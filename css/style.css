@@ -226,8 +226,9 @@ body.theme-transition {
 }
 .award-date { font-variant-numeric: tabular-nums; opacity: .85; }
 
-.motto { margin-top: 26px; color: var(--text-dim); font-size: 15px; }
-.hero-stats { margin-top: 10px; font-size: 13px; color: var(--text-dim); display: flex; gap: 10px; align-items: center; }
+.motto { margin-top: 20px; color: var(--text-dim); font-size: 15px; }
+.motto + .motto { margin-top: 7px; }
+.hero-stats { margin-top: 14px; font-size: 13px; color: var(--text-dim); display: flex; gap: 10px; align-items: center; }
 .hero-stats i { font-style: normal; opacity: .5; }
 #uptime .up-link {
   color: var(--accent); font-weight: 600; position: relative;
@@ -241,7 +242,7 @@ body.theme-transition {
 /* 长按彩蛋期间禁用文本选中，避免误拖出选区 */
 body.holding { user-select: none; }
 
-.social-row { display: flex; gap: 4px; margin-top: 22px; flex-wrap: wrap; justify-content: center; }
+.social-row { display: flex; gap: 4px; margin-top: 20px; flex-wrap: wrap; justify-content: center; }
 .social {
   position: relative; display: grid; place-items: center;
   width: 46px; height: 46px; padding: 0; border: 0; border-radius: 13px;
@@ -284,7 +285,7 @@ body.holding { user-select: none; }
 }
 
 .hero-cta {
-  margin-top: 40px; display: flex; align-items: center; gap: 14px;
+  margin-top: 34px; display: flex; align-items: center; gap: 14px;
   padding: 14px 22px; border-radius: 14px; font-size: 14px;
   transition: all .3s; cursor: pointer;
 }
@@ -391,6 +392,8 @@ body.holding { user-select: none; }
 .about-item { padding: 26px 22px; border-radius: 18px; transition: all .35s; }
 .about-item:hover { transform: translateY(-6px); box-shadow: var(--shadow); border-color: var(--accent); }
 .about-emoji { font-size: 30px; display: block; margin-bottom: 12px; }
+.about-logo { display: grid; place-items: center; width: 30px; height: 30px; margin-bottom: 12px; color: #d97757; }
+.about-logo svg { width: 30px; height: 30px; }
 .about-item h4 { margin-bottom: 8px; font-size: 16px; }
 .about-item p { font-size: 13.5px; color: var(--text-dim); line-height: 1.7; }
 

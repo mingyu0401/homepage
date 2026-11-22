@@ -557,12 +557,12 @@
 
   function geometry() {
     const b = pill.getBoundingClientRect();
-    // 终点形状 = 开关模块的操场形外框（略放大 2px，收口时完全盖住描边）
-    inT = Math.max(0, b.top - 2);
-    inL = Math.max(0, b.left - 2);
-    inB = Math.max(0, innerHeight - b.bottom - 2);
-    inR = Math.max(0, innerWidth - b.right - 2);
-    rad0 = b.height / 2 + 2;
+    // 终点形状 = 开关边框外框本身，收口结束时不留下多余光晕
+    inT = Math.max(0, b.top);
+    inL = Math.max(0, b.left);
+    inB = Math.max(0, innerHeight - b.bottom);
+    inR = Math.max(0, innerWidth - b.right);
+    rad0 = Math.min(b.width, b.height) / 2;
   }
   function paint() {
     const k = 1 - coverage; // 1 = 胶囊收口，0 = 铺满全屏
