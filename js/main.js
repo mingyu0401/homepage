@@ -698,12 +698,25 @@
   el.textContent = new Date().getFullYear();
 })();
 
-/* ===== LiveXP 最新版本号（拉取失败则保留 HTML 里的兜底值） ===== */
+/* ===== 项目数量与最新版本号（读 data/stats.json，由 GitHub Actions 每 3 天生成） ===== */
 (() => {
-  const el = document.getElementById('lxv');
-  if (!el) return;
-  fetch('https://api.github.com/repos/mingyu0401/liveXP/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
-    .then(r => r.ok ? r.json() : Promise.reject())
-    .then(d => { if (d && d.tag_name) el.textContent = d.tag_name; })
-    .catch(() => {});
+  const nameEl = document.getElementById('lx-name');
+  const verEl = document.getElementById('lxv');
+  const cntEl = document.getElementById('repo-count');
+  if (!nameEl && !verEl && !cntEl) return;
+
+  fetch('data/stats.json', { cache: 'no-cache' })
+    .then(r => r.ok ? r.json() : Promise.reject(new Error('stats.json ' + r.status)))
+    .then(d => {
+      if (!d) return;
+      if (cntEl && typeof d.repoCount === 'number') cntEl.textContent = d.repoCount;
+      const latest = d.latest;
+      if (!latest || !latest.name) return;
+      if (nameEl) {
+        nameEl.textContent = latest.name;
+        if (latest.url) nameEl.href = latest.url;
+      }
+      if (verEl && latest.version) verEl.textContent = latest.version;
+    })
+    .catch(() => { /* 拉取失败保留 HTML 里的兜底值 */ });
 })();

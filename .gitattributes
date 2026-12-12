@@ -1,0 +1,3 @@
+# CI 脚本必须保持 LF，否则在 Linux runner 上可能出错
+.github/** text eol=lf
+data/*.json text eol=lf
