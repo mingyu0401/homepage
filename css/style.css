@@ -438,6 +438,8 @@ body.holding { user-select: none; }
 .footer-name { font-weight: 700; }
 .footer-quote { font-style: italic; color: var(--text-dim); font-size: 14px; }
 .footer-copy { font-size: 12px; color: var(--text-dim); opacity: .8; }
+.footer-icp { font-size: 12px; color: var(--text-dim); opacity: .8; width: fit-content; transition: color .2s, opacity .2s; }
+.footer-icp:hover { color: var(--accent); opacity: 1; }
 .theme-switch {
   display: flex; border-radius: 999px; padding: 3px;
   position: absolute; right: 4px; top: 0;
@@ -500,6 +502,7 @@ html.no-intro .nav, html.no-intro .theme-switch { animation: none; }
   .emoo-side { width: 100%; }
   .about-grid { grid-template-columns: 1fr; }
   .site-footer { justify-content: center; text-align: center; }
+  .footer-icp { align-self: center; }
   /* 导航与主题开关并排一行，固定头只占一行高 */
   .site-header { flex-direction: row; align-items: center; justify-content: center; gap: 6px; padding: 0 6px; }
   .nav { width: auto; justify-content: center; gap: 1px; padding: 5px 5px; }
