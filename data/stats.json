@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-16T13:03:41Z",
-  "repoCount": 11,
+  "updatedAt": "2026-12-19T07:18:36Z",
+  "repoCount": 12,
   "latest": {
-    "name": "HWP240yes",
-    "version": "v1.11.1",
-    "url": "https://github.com/mingyu0401/HWP240yes/releases/latest",
-    "pushedAt": "2026-12-15T15:33:45Z"
+    "name": "windesk-mini",
+    "version": "v1.5.5",
+    "url": "https://github.com/mingyu0401/windesk-mini/releases/latest",
+    "pushedAt": "2026-12-17T16:37:05Z"
   }
 }
